@@ -4,7 +4,16 @@ Helps students study the topics they missed when they were absent from class.
 
 **Live app:** https://lectnotes.vercel.app/
 
-**Credits:** Code from [somusevg/LectNotes](https://github.com/somusevg/LectNotes) by Vikas Somuse, included here with its full commit history under the MIT License.
+## Team
+
+Built together by:
+
+- **Sujal Supekar** ([sujal6289](https://github.com/sujal6289)): idea and planning, frontend and design, backend and AI, testing and deployment
+- **Vikas Somuse** ([somusevg](https://github.com/somusevg)): development, author of the original commits, owner of the original repository
+
+The code comes from [somusevg/LectNotes](https://github.com/somusevg/LectNotes) and is included here with its full commit history under the MIT License.
+
+## About
 
 LectNotes turns lecture audio or pasted notes into a private study pack with a summary, key concepts, flashcards, and a quiz.
 
